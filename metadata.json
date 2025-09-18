@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Cyber Security Threat Dashboard",
+  "description": "A dashboard for SOC analysts to get real-time information about the latest cyberattacks, emerging malware, and cybersecurity news, powered by the Gemini API.",
+  "requestFramePermissions": []
+}
